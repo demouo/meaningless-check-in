@@ -1,0 +1,10 @@
+#!/usr/bin/env bash
+
+# mnls - Meaningless Check-in System CLI
+# This script provides a convenient way to run the check-in CLI
+
+# Get the directory where this script is located
+SCRIPT_DIR="$( cd "$( dirname "${BASH_SOURCE[0]}" )" && pwd )"
+
+# Run the CLI with all arguments passed to this script
+python "$SCRIPT_DIR/cli/main.py" "$@"
